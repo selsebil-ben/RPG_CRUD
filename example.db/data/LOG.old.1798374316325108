@@ -1,0 +1,109 @@
+2026/12/27-13:25:02.444054 c2c RocksDB version: 8.8.1
+2026/12/27-13:25:02.444175 c2c Compile date 2022-10-11 08:49:59
+2026/12/27-13:25:02.444208 c2c DB SUMMARY
+2026/12/27-13:25:02.444230 c2c Host name (Env):  PC-SELSEBIL
+2026/12/27-13:25:02.444248 c2c DB Session ID:  V5ME4IDTGW9W6FLG14MU
+2026/12/27-13:25:02.449430 c2c CURRENT file:  CURRENT
+2026/12/27-13:25:02.449494 c2c IDENTITY file:  IDENTITY
+2026/12/27-13:25:02.449759 c2c MANIFEST file:  MANIFEST-000070 size: 349 Bytes
+2026/12/27-13:25:02.449823 c2c SST files in example.db\data dir, Total Num: 2, files: 000064.sst 000068.sst 
+2026/12/27-13:25:02.449856 c2c Write Ahead Log file in example.db\data: 000004.log size: 92 ; 000011.log size: 2996 ; 000021.log size: 40 ; 000027.log size: 14712 ; 000034.log size: 80 ; 000040.log size: 20 ; 000046.log size: 20 ; 000052.log size: 100 ; 000059.log size: 70 ; 000069.log size: 20 ; 
+2026/12/27-13:25:02.450104 c2c                         Options.error_if_exists: 0
+2026/12/27-13:25:02.450128 c2c                       Options.create_if_missing: 0
+2026/12/27-13:25:02.450140 c2c                         Options.paranoid_checks: 1
+2026/12/27-13:25:02.450151 c2c             Options.flush_verify_memtable_count: 1
+2026/12/27-13:25:02.450162 c2c          Options.compaction_verify_record_count: 1
+2026/12/27-13:25:02.450172 c2c                               Options.track_and_verify_wals_in_manifest: 0
+2026/12/27-13:25:02.450183 c2c        Options.verify_sst_unique_id_in_manifest: 1
+2026/12/27-13:25:02.450193 c2c                                     Options.env: 000001AFDD8733B0
+2026/12/27-13:25:02.450205 c2c                                      Options.fs: WinFS
+2026/12/27-13:25:02.450216 c2c                                Options.info_log: 000001AFFF0E47A0
+2026/12/27-13:25:02.450227 c2c                Options.max_file_opening_threads: 16
+2026/12/27-13:25:02.450238 c2c                              Options.statistics: 0000000000000000
+2026/12/27-13:25:02.450248 c2c                               Options.use_fsync: 0
+2026/12/27-13:25:02.450259 c2c                       Options.max_log_file_size: 0
+2026/12/27-13:25:02.450270 c2c                  Options.max_manifest_file_size: 1073741824
+2026/12/27-13:25:02.450281 c2c                   Options.log_file_time_to_roll: 0
+2026/12/27-13:25:02.450292 c2c                       Options.keep_log_file_num: 1000
+2026/12/27-13:25:02.450302 c2c                    Options.recycle_log_file_num: 0
+2026/12/27-13:25:02.450313 c2c                         Options.allow_fallocate: 1
+2026/12/27-13:25:02.450323 c2c                        Options.allow_mmap_reads: 0
+2026/12/27-13:25:02.450334 c2c                       Options.allow_mmap_writes: 0
+2026/12/27-13:25:02.450344 c2c                        Options.use_direct_reads: 0
+2026/12/27-13:25:02.450354 c2c                        Options.use_direct_io_for_flush_and_compaction: 0
+2026/12/27-13:25:02.450365 c2c          Options.create_missing_column_families: 1
+2026/12/27-13:25:02.450375 c2c                              Options.db_log_dir: 
+2026/12/27-13:25:02.450386 c2c                                 Options.wal_dir: 
+2026/12/27-13:25:02.450396 c2c                Options.table_cache_numshardbits: 6
+2026/12/27-13:25:02.450406 c2c                         Options.WAL_ttl_seconds: 0
+2026/12/27-13:25:02.450417 c2c                       Options.WAL_size_limit_MB: 0
+2026/12/27-13:25:02.450428 c2c                        Options.max_write_batch_group_size_bytes: 1048576
+2026/12/27-13:25:02.450439 c2c             Options.manifest_preallocation_size: 4194304
+2026/12/27-13:25:02.450450 c2c                     Options.is_fd_close_on_exec: 1
+2026/12/27-13:25:02.450460 c2c                   Options.advise_random_on_open: 1
+2026/12/27-13:25:02.450470 c2c                    Options.db_write_buffer_size: 0
+2026/12/27-13:25:02.450481 c2c                    Options.write_buffer_manager: 000001AFFF28D070
+2026/12/27-13:25:02.450492 c2c         Options.access_hint_on_compaction_start: 1
+2026/12/27-13:25:02.450503 c2c           Options.random_access_max_buffer_size: 1048576
+2026/12/27-13:25:02.450513 c2c                      Options.use_adaptive_mutex: 0
+2026/12/27-13:25:02.450581 c2c                            Options.rate_limiter: 0000000000000000
+2026/12/27-13:25:02.450601 c2c     Options.sst_file_manager.rate_bytes_per_sec: 0
+2026/12/27-13:25:02.450614 c2c                       Options.wal_recovery_mode: 2
+2026/12/27-13:25:02.450625 c2c                  Options.enable_thread_tracking: 0
+2026/12/27-13:25:02.450635 c2c                  Options.enable_pipelined_write: 0
+2026/12/27-13:25:02.450645 c2c                  Options.unordered_write: 0
+2026/12/27-13:25:02.450656 c2c         Options.allow_concurrent_memtable_write: 1
+2026/12/27-13:25:02.450666 c2c      Options.enable_write_thread_adaptive_yield: 1
+2026/12/27-13:25:02.450676 c2c             Options.write_thread_max_yield_usec: 100
+2026/12/27-13:25:02.450687 c2c            Options.write_thread_slow_yield_usec: 3
+2026/12/27-13:25:02.450698 c2c                               Options.row_cache: None
+2026/12/27-13:25:02.450708 c2c                              Options.wal_filter: None
+2026/12/27-13:25:02.450718 c2c             Options.avoid_flush_during_recovery: 0
+2026/12/27-13:25:02.450729 c2c             Options.allow_ingest_behind: 0
+2026/12/27-13:25:02.450739 c2c             Options.two_write_queues: 0
+2026/12/27-13:25:02.450749 c2c             Options.manual_wal_flush: 0
+2026/12/27-13:25:02.450760 c2c             Options.wal_compression: 0
+2026/12/27-13:25:02.450770 c2c             Options.atomic_flush: 0
+2026/12/27-13:25:02.450780 c2c             Options.avoid_unnecessary_blocking_io: 0
+2026/12/27-13:25:02.450791 c2c                 Options.persist_stats_to_disk: 0
+2026/12/27-13:25:02.450802 c2c                 Options.write_dbid_to_manifest: 0
+2026/12/27-13:25:02.450813 c2c                 Options.log_readahead_size: 0
+2026/12/27-13:25:02.450824 c2c                 Options.file_checksum_gen_factory: Unknown
+2026/12/27-13:25:02.450835 c2c                 Options.best_efforts_recovery: 0
+2026/12/27-13:25:02.450846 c2c                Options.max_bgerror_resume_count: 2147483647
+2026/12/27-13:25:02.450856 c2c            Options.bgerror_resume_retry_interval: 1000000
+2026/12/27-13:25:02.450867 c2c             Options.allow_data_in_errors: 0
+2026/12/27-13:25:02.450878 c2c             Options.db_host_id: __hostname__
+2026/12/27-13:25:02.450888 c2c             Options.enforce_single_del_contracts: true
+2026/12/27-13:25:02.450899 c2c             Options.max_background_jobs: 6
+2026/12/27-13:25:02.450910 c2c             Options.max_background_compactions: -1
+2026/12/27-13:25:02.450921 c2c             Options.max_subcompactions: 1
+2026/12/27-13:25:02.450931 c2c             Options.avoid_flush_during_shutdown: 0
+2026/12/27-13:25:02.450942 c2c           Options.writable_file_max_buffer_size: 1048576
+2026/12/27-13:25:02.450953 c2c             Options.delayed_write_rate : 16777216
+2026/12/27-13:25:02.450963 c2c             Options.max_total_wal_size: 0
+2026/12/27-13:25:02.450974 c2c             Options.delete_obsolete_files_period_micros: 21600000000
+2026/12/27-13:25:02.450984 c2c                   Options.stats_dump_period_sec: 600
+2026/12/27-13:25:02.450996 c2c                 Options.stats_persist_period_sec: 600
+2026/12/27-13:25:02.451006 c2c                 Options.stats_history_buffer_size: 1048576
+2026/12/27-13:25:02.451017 c2c                          Options.max_open_files: -1
+2026/12/27-13:25:02.451028 c2c                          Options.bytes_per_sync: 1048576
+2026/12/27-13:25:02.451039 c2c                      Options.wal_bytes_per_sync: 0
+2026/12/27-13:25:02.451049 c2c                   Options.strict_bytes_per_sync: 0
+2026/12/27-13:25:02.451060 c2c       Options.compaction_readahead_size: 2097152
+2026/12/27-13:25:02.451070 c2c                  Options.max_background_flushes: -1
+2026/12/27-13:25:02.451082 c2c Options.daily_offpeak_time_utc: 
+2026/12/27-13:25:02.451092 c2c Compression algorithms supported:
+2026/12/27-13:25:02.451104 c2c 	kZSTD supported: 1
+2026/12/27-13:25:02.451115 c2c 	kSnappyCompression supported: 0
+2026/12/27-13:25:02.451127 c2c 	kBZip2Compression supported: 0
+2026/12/27-13:25:02.451179 c2c 	kZlibCompression supported: 0
+2026/12/27-13:25:02.451197 c2c 	kLZ4Compression supported: 1
+2026/12/27-13:25:02.451208 c2c 	kXpressCompression supported: 0
+2026/12/27-13:25:02.451219 c2c 	kLZ4HCCompression supported: 1
+2026/12/27-13:25:02.451229 c2c 	kZSTDNotFinalCompression supported: 1
+2026/12/27-13:25:02.451243 c2c Fast CRC32 supported: Not supported on x86
+2026/12/27-13:25:02.451254 c2c DMutex implementation: std::mutex
+2026/12/27-13:25:02.453383 c2c [WARN] [db/db_impl/db_impl_open.cc:2248] DB::Open() failed: IO error: Failed to create lock file: example.db\data/LOCK: Le processus ne peut pas accéder au fichier car ce fichier est utilisé par un autre processus.
+2026/12/27-13:25:02.453435 c2c [db/db_impl/db_impl.cc:487] Shutdown: canceling all background work
+2026/12/27-13:25:02.453489 c2c [db/db_impl/db_impl.cc:668] Shutdown complete

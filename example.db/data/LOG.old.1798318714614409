@@ -1,0 +1,109 @@
+2026/12/26-21:58:04.956711 702c RocksDB version: 8.8.1
+2026/12/26-21:58:04.956850 702c Compile date 2022-10-11 08:49:59
+2026/12/26-21:58:04.956880 702c DB SUMMARY
+2026/12/26-21:58:04.956901 702c Host name (Env):  PC-SELSEBIL
+2026/12/26-21:58:04.956918 702c DB Session ID:  QF3XBN6MX7N9IKGIVI7H
+2026/12/26-21:58:04.959878 702c CURRENT file:  CURRENT
+2026/12/26-21:58:04.959936 702c IDENTITY file:  IDENTITY
+2026/12/26-21:58:04.960186 702c MANIFEST file:  MANIFEST-000041 size: 448 Bytes
+2026/12/26-21:58:04.960229 702c SST files in example.db\data dir, Total Num: 3, files: 000017.sst 000020.sst 000033.sst 
+2026/12/26-21:58:04.960258 702c Write Ahead Log file in example.db\data: 000004.log size: 92 ; 000011.log size: 2996 ; 000021.log size: 40 ; 000027.log size: 14712 ; 000034.log size: 80 ; 000040.log size: 20 ; 
+2026/12/26-21:58:04.960606 702c                         Options.error_if_exists: 0
+2026/12/26-21:58:04.960630 702c                       Options.create_if_missing: 0
+2026/12/26-21:58:04.960641 702c                         Options.paranoid_checks: 1
+2026/12/26-21:58:04.960651 702c             Options.flush_verify_memtable_count: 1
+2026/12/26-21:58:04.960660 702c          Options.compaction_verify_record_count: 1
+2026/12/26-21:58:04.960669 702c                               Options.track_and_verify_wals_in_manifest: 0
+2026/12/26-21:58:04.960678 702c        Options.verify_sst_unique_id_in_manifest: 1
+2026/12/26-21:58:04.960687 702c                                     Options.env: 00000287DEF93E20
+2026/12/26-21:58:04.960697 702c                                      Options.fs: WinFS
+2026/12/26-21:58:04.960706 702c                                Options.info_log: 00000287E30C4730
+2026/12/26-21:58:04.960716 702c                Options.max_file_opening_threads: 16
+2026/12/26-21:58:04.960726 702c                              Options.statistics: 0000000000000000
+2026/12/26-21:58:04.960737 702c                               Options.use_fsync: 0
+2026/12/26-21:58:04.960747 702c                       Options.max_log_file_size: 0
+2026/12/26-21:58:04.960758 702c                  Options.max_manifest_file_size: 1073741824
+2026/12/26-21:58:04.960769 702c                   Options.log_file_time_to_roll: 0
+2026/12/26-21:58:04.960780 702c                       Options.keep_log_file_num: 1000
+2026/12/26-21:58:04.960791 702c                    Options.recycle_log_file_num: 0
+2026/12/26-21:58:04.960802 702c                         Options.allow_fallocate: 1
+2026/12/26-21:58:04.960812 702c                        Options.allow_mmap_reads: 0
+2026/12/26-21:58:04.960823 702c                       Options.allow_mmap_writes: 0
+2026/12/26-21:58:04.960834 702c                        Options.use_direct_reads: 0
+2026/12/26-21:58:04.960845 702c                        Options.use_direct_io_for_flush_and_compaction: 0
+2026/12/26-21:58:04.960858 702c          Options.create_missing_column_families: 1
+2026/12/26-21:58:04.960869 702c                              Options.db_log_dir: 
+2026/12/26-21:58:04.960880 702c                                 Options.wal_dir: 
+2026/12/26-21:58:04.960891 702c                Options.table_cache_numshardbits: 6
+2026/12/26-21:58:04.960902 702c                         Options.WAL_ttl_seconds: 0
+2026/12/26-21:58:04.960913 702c                       Options.WAL_size_limit_MB: 0
+2026/12/26-21:58:04.960924 702c                        Options.max_write_batch_group_size_bytes: 1048576
+2026/12/26-21:58:04.960935 702c             Options.manifest_preallocation_size: 4194304
+2026/12/26-21:58:04.960947 702c                     Options.is_fd_close_on_exec: 1
+2026/12/26-21:58:04.960958 702c                   Options.advise_random_on_open: 1
+2026/12/26-21:58:04.960970 702c                    Options.db_write_buffer_size: 0
+2026/12/26-21:58:04.960981 702c                    Options.write_buffer_manager: 00000287E2D980D0
+2026/12/26-21:58:04.960992 702c         Options.access_hint_on_compaction_start: 1
+2026/12/26-21:58:04.961003 702c           Options.random_access_max_buffer_size: 1048576
+2026/12/26-21:58:04.961014 702c                      Options.use_adaptive_mutex: 0
+2026/12/26-21:58:04.961090 702c                            Options.rate_limiter: 0000000000000000
+2026/12/26-21:58:04.961111 702c     Options.sst_file_manager.rate_bytes_per_sec: 0
+2026/12/26-21:58:04.961124 702c                       Options.wal_recovery_mode: 2
+2026/12/26-21:58:04.961135 702c                  Options.enable_thread_tracking: 0
+2026/12/26-21:58:04.961146 702c                  Options.enable_pipelined_write: 0
+2026/12/26-21:58:04.961157 702c                  Options.unordered_write: 0
+2026/12/26-21:58:04.961167 702c         Options.allow_concurrent_memtable_write: 1
+2026/12/26-21:58:04.961178 702c      Options.enable_write_thread_adaptive_yield: 1
+2026/12/26-21:58:04.961189 702c             Options.write_thread_max_yield_usec: 100
+2026/12/26-21:58:04.961201 702c            Options.write_thread_slow_yield_usec: 3
+2026/12/26-21:58:04.961212 702c                               Options.row_cache: None
+2026/12/26-21:58:04.961223 702c                              Options.wal_filter: None
+2026/12/26-21:58:04.961236 702c             Options.avoid_flush_during_recovery: 0
+2026/12/26-21:58:04.961247 702c             Options.allow_ingest_behind: 0
+2026/12/26-21:58:04.961260 702c             Options.two_write_queues: 0
+2026/12/26-21:58:04.961271 702c             Options.manual_wal_flush: 0
+2026/12/26-21:58:04.961283 702c             Options.wal_compression: 0
+2026/12/26-21:58:04.961293 702c             Options.atomic_flush: 0
+2026/12/26-21:58:04.961304 702c             Options.avoid_unnecessary_blocking_io: 0
+2026/12/26-21:58:04.961315 702c                 Options.persist_stats_to_disk: 0
+2026/12/26-21:58:04.961327 702c                 Options.write_dbid_to_manifest: 0
+2026/12/26-21:58:04.961339 702c                 Options.log_readahead_size: 0
+2026/12/26-21:58:04.961351 702c                 Options.file_checksum_gen_factory: Unknown
+2026/12/26-21:58:04.961363 702c                 Options.best_efforts_recovery: 0
+2026/12/26-21:58:04.961375 702c                Options.max_bgerror_resume_count: 2147483647
+2026/12/26-21:58:04.961386 702c            Options.bgerror_resume_retry_interval: 1000000
+2026/12/26-21:58:04.961398 702c             Options.allow_data_in_errors: 0
+2026/12/26-21:58:04.961409 702c             Options.db_host_id: __hostname__
+2026/12/26-21:58:04.961420 702c             Options.enforce_single_del_contracts: true
+2026/12/26-21:58:04.961431 702c             Options.max_background_jobs: 6
+2026/12/26-21:58:04.961442 702c             Options.max_background_compactions: -1
+2026/12/26-21:58:04.961453 702c             Options.max_subcompactions: 1
+2026/12/26-21:58:04.961464 702c             Options.avoid_flush_during_shutdown: 0
+2026/12/26-21:58:04.961475 702c           Options.writable_file_max_buffer_size: 1048576
+2026/12/26-21:58:04.961486 702c             Options.delayed_write_rate : 16777216
+2026/12/26-21:58:04.961497 702c             Options.max_total_wal_size: 0
+2026/12/26-21:58:04.961509 702c             Options.delete_obsolete_files_period_micros: 21600000000
+2026/12/26-21:58:04.961520 702c                   Options.stats_dump_period_sec: 600
+2026/12/26-21:58:04.961531 702c                 Options.stats_persist_period_sec: 600
+2026/12/26-21:58:04.961543 702c                 Options.stats_history_buffer_size: 1048576
+2026/12/26-21:58:04.961554 702c                          Options.max_open_files: -1
+2026/12/26-21:58:04.961565 702c                          Options.bytes_per_sync: 1048576
+2026/12/26-21:58:04.961576 702c                      Options.wal_bytes_per_sync: 0
+2026/12/26-21:58:04.961587 702c                   Options.strict_bytes_per_sync: 0
+2026/12/26-21:58:04.961598 702c       Options.compaction_readahead_size: 2097152
+2026/12/26-21:58:04.961608 702c                  Options.max_background_flushes: -1
+2026/12/26-21:58:04.961615 702c Options.daily_offpeak_time_utc: 
+2026/12/26-21:58:04.961621 702c Compression algorithms supported:
+2026/12/26-21:58:04.961628 702c 	kZSTD supported: 1
+2026/12/26-21:58:04.961635 702c 	kSnappyCompression supported: 0
+2026/12/26-21:58:04.961642 702c 	kBZip2Compression supported: 0
+2026/12/26-21:58:04.961674 702c 	kZlibCompression supported: 0
+2026/12/26-21:58:04.961684 702c 	kLZ4Compression supported: 1
+2026/12/26-21:58:04.961691 702c 	kXpressCompression supported: 0
+2026/12/26-21:58:04.961698 702c 	kLZ4HCCompression supported: 1
+2026/12/26-21:58:04.961705 702c 	kZSTDNotFinalCompression supported: 1
+2026/12/26-21:58:04.961713 702c Fast CRC32 supported: Not supported on x86
+2026/12/26-21:58:04.961720 702c DMutex implementation: std::mutex
+2026/12/26-21:58:04.963451 702c [WARN] [db/db_impl/db_impl_open.cc:2248] DB::Open() failed: IO error: Failed to create lock file: example.db\data/LOCK: Le processus ne peut pas accéder au fichier car ce fichier est utilisé par un autre processus.
+2026/12/26-21:58:04.963506 702c [db/db_impl/db_impl.cc:487] Shutdown: canceling all background work
+2026/12/26-21:58:04.963562 702c [db/db_impl/db_impl.cc:668] Shutdown complete

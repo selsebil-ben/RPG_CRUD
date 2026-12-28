@@ -1,0 +1,109 @@
+2026/12/27-15:27:07.572998 839c RocksDB version: 8.8.1
+2026/12/27-15:27:07.573313 839c Compile date 2022-10-11 08:49:59
+2026/12/27-15:27:07.573409 839c DB SUMMARY
+2026/12/27-15:27:07.573458 839c Host name (Env):  PC-SELSEBIL
+2026/12/27-15:27:07.573497 839c DB Session ID:  H1JB8N0XBWY4MO368DV4
+2026/12/27-15:27:07.581711 839c CURRENT file:  CURRENT
+2026/12/27-15:27:07.581817 839c IDENTITY file:  IDENTITY
+2026/12/27-15:27:07.582233 839c MANIFEST file:  MANIFEST-000076 size: 349 Bytes
+2026/12/27-15:27:07.582314 839c SST files in example.db\data dir, Total Num: 2, files: 000064.sst 000068.sst 
+2026/12/27-15:27:07.582368 839c Write Ahead Log file in example.db\data: 000004.log size: 92 ; 000011.log size: 2996 ; 000021.log size: 40 ; 000027.log size: 14712 ; 000034.log size: 80 ; 000040.log size: 20 ; 000046.log size: 20 ; 000052.log size: 100 ; 000059.log size: 70 ; 000069.log size: 20 ; 000075.log size: 1301 ; 
+2026/12/27-15:27:07.583208 839c                         Options.error_if_exists: 0
+2026/12/27-15:27:07.583253 839c                       Options.create_if_missing: 0
+2026/12/27-15:27:07.583274 839c                         Options.paranoid_checks: 1
+2026/12/27-15:27:07.583293 839c             Options.flush_verify_memtable_count: 1
+2026/12/27-15:27:07.583312 839c          Options.compaction_verify_record_count: 1
+2026/12/27-15:27:07.583331 839c                               Options.track_and_verify_wals_in_manifest: 0
+2026/12/27-15:27:07.583351 839c        Options.verify_sst_unique_id_in_manifest: 1
+2026/12/27-15:27:07.583369 839c                                     Options.env: 0000024B5D73C4E0
+2026/12/27-15:27:07.583390 839c                                      Options.fs: WinFS
+2026/12/27-15:27:07.583411 839c                                Options.info_log: 0000024B0A415550
+2026/12/27-15:27:07.583430 839c                Options.max_file_opening_threads: 16
+2026/12/27-15:27:07.583449 839c                              Options.statistics: 0000000000000000
+2026/12/27-15:27:07.583468 839c                               Options.use_fsync: 0
+2026/12/27-15:27:07.583487 839c                       Options.max_log_file_size: 0
+2026/12/27-15:27:07.583506 839c                  Options.max_manifest_file_size: 1073741824
+2026/12/27-15:27:07.583525 839c                   Options.log_file_time_to_roll: 0
+2026/12/27-15:27:07.583543 839c                       Options.keep_log_file_num: 1000
+2026/12/27-15:27:07.583562 839c                    Options.recycle_log_file_num: 0
+2026/12/27-15:27:07.583582 839c                         Options.allow_fallocate: 1
+2026/12/27-15:27:07.583602 839c                        Options.allow_mmap_reads: 0
+2026/12/27-15:27:07.583621 839c                       Options.allow_mmap_writes: 0
+2026/12/27-15:27:07.583639 839c                        Options.use_direct_reads: 0
+2026/12/27-15:27:07.583658 839c                        Options.use_direct_io_for_flush_and_compaction: 0
+2026/12/27-15:27:07.583677 839c          Options.create_missing_column_families: 1
+2026/12/27-15:27:07.583696 839c                              Options.db_log_dir: 
+2026/12/27-15:27:07.583715 839c                                 Options.wal_dir: 
+2026/12/27-15:27:07.583734 839c                Options.table_cache_numshardbits: 6
+2026/12/27-15:27:07.583752 839c                         Options.WAL_ttl_seconds: 0
+2026/12/27-15:27:07.583771 839c                       Options.WAL_size_limit_MB: 0
+2026/12/27-15:27:07.583789 839c                        Options.max_write_batch_group_size_bytes: 1048576
+2026/12/27-15:27:07.583808 839c             Options.manifest_preallocation_size: 4194304
+2026/12/27-15:27:07.583828 839c                     Options.is_fd_close_on_exec: 1
+2026/12/27-15:27:07.583846 839c                   Options.advise_random_on_open: 1
+2026/12/27-15:27:07.583864 839c                    Options.db_write_buffer_size: 0
+2026/12/27-15:27:07.583883 839c                    Options.write_buffer_manager: 0000024B0A392700
+2026/12/27-15:27:07.583902 839c         Options.access_hint_on_compaction_start: 1
+2026/12/27-15:27:07.583921 839c           Options.random_access_max_buffer_size: 1048576
+2026/12/27-15:27:07.584050 839c                      Options.use_adaptive_mutex: 0
+2026/12/27-15:27:07.584085 839c                            Options.rate_limiter: 0000000000000000
+2026/12/27-15:27:07.584115 839c     Options.sst_file_manager.rate_bytes_per_sec: 0
+2026/12/27-15:27:07.584135 839c                       Options.wal_recovery_mode: 2
+2026/12/27-15:27:07.584155 839c                  Options.enable_thread_tracking: 0
+2026/12/27-15:27:07.584174 839c                  Options.enable_pipelined_write: 0
+2026/12/27-15:27:07.584193 839c                  Options.unordered_write: 0
+2026/12/27-15:27:07.584211 839c         Options.allow_concurrent_memtable_write: 1
+2026/12/27-15:27:07.584231 839c      Options.enable_write_thread_adaptive_yield: 1
+2026/12/27-15:27:07.584250 839c             Options.write_thread_max_yield_usec: 100
+2026/12/27-15:27:07.584270 839c            Options.write_thread_slow_yield_usec: 3
+2026/12/27-15:27:07.584289 839c                               Options.row_cache: None
+2026/12/27-15:27:07.584308 839c                              Options.wal_filter: None
+2026/12/27-15:27:07.584328 839c             Options.avoid_flush_during_recovery: 0
+2026/12/27-15:27:07.584347 839c             Options.allow_ingest_behind: 0
+2026/12/27-15:27:07.584366 839c             Options.two_write_queues: 0
+2026/12/27-15:27:07.584385 839c             Options.manual_wal_flush: 0
+2026/12/27-15:27:07.584403 839c             Options.wal_compression: 0
+2026/12/27-15:27:07.584421 839c             Options.atomic_flush: 0
+2026/12/27-15:27:07.584440 839c             Options.avoid_unnecessary_blocking_io: 0
+2026/12/27-15:27:07.584460 839c                 Options.persist_stats_to_disk: 0
+2026/12/27-15:27:07.584480 839c                 Options.write_dbid_to_manifest: 0
+2026/12/27-15:27:07.584499 839c                 Options.log_readahead_size: 0
+2026/12/27-15:27:07.584518 839c                 Options.file_checksum_gen_factory: Unknown
+2026/12/27-15:27:07.584537 839c                 Options.best_efforts_recovery: 0
+2026/12/27-15:27:07.584555 839c                Options.max_bgerror_resume_count: 2147483647
+2026/12/27-15:27:07.584575 839c            Options.bgerror_resume_retry_interval: 1000000
+2026/12/27-15:27:07.584594 839c             Options.allow_data_in_errors: 0
+2026/12/27-15:27:07.584612 839c             Options.db_host_id: __hostname__
+2026/12/27-15:27:07.584630 839c             Options.enforce_single_del_contracts: true
+2026/12/27-15:27:07.584650 839c             Options.max_background_jobs: 6
+2026/12/27-15:27:07.584668 839c             Options.max_background_compactions: -1
+2026/12/27-15:27:07.584687 839c             Options.max_subcompactions: 1
+2026/12/27-15:27:07.584706 839c             Options.avoid_flush_during_shutdown: 0
+2026/12/27-15:27:07.584725 839c           Options.writable_file_max_buffer_size: 1048576
+2026/12/27-15:27:07.584744 839c             Options.delayed_write_rate : 16777216
+2026/12/27-15:27:07.584762 839c             Options.max_total_wal_size: 0
+2026/12/27-15:27:07.584781 839c             Options.delete_obsolete_files_period_micros: 21600000000
+2026/12/27-15:27:07.584801 839c                   Options.stats_dump_period_sec: 600
+2026/12/27-15:27:07.584820 839c                 Options.stats_persist_period_sec: 600
+2026/12/27-15:27:07.584838 839c                 Options.stats_history_buffer_size: 1048576
+2026/12/27-15:27:07.584911 839c                          Options.max_open_files: -1
+2026/12/27-15:27:07.584932 839c                          Options.bytes_per_sync: 1048576
+2026/12/27-15:27:07.584951 839c                      Options.wal_bytes_per_sync: 0
+2026/12/27-15:27:07.584970 839c                   Options.strict_bytes_per_sync: 0
+2026/12/27-15:27:07.584989 839c       Options.compaction_readahead_size: 2097152
+2026/12/27-15:27:07.585008 839c                  Options.max_background_flushes: -1
+2026/12/27-15:27:07.585027 839c Options.daily_offpeak_time_utc: 
+2026/12/27-15:27:07.585046 839c Compression algorithms supported:
+2026/12/27-15:27:07.585067 839c 	kZSTD supported: 1
+2026/12/27-15:27:07.585184 839c 	kSnappyCompression supported: 0
+2026/12/27-15:27:07.585213 839c 	kBZip2Compression supported: 0
+2026/12/27-15:27:07.585232 839c 	kZlibCompression supported: 0
+2026/12/27-15:27:07.585251 839c 	kLZ4Compression supported: 1
+2026/12/27-15:27:07.585270 839c 	kXpressCompression supported: 0
+2026/12/27-15:27:07.585288 839c 	kLZ4HCCompression supported: 1
+2026/12/27-15:27:07.585306 839c 	kZSTDNotFinalCompression supported: 1
+2026/12/27-15:27:07.585329 839c Fast CRC32 supported: Not supported on x86
+2026/12/27-15:27:07.585348 839c DMutex implementation: std::mutex
+2026/12/27-15:27:07.588792 839c [WARN] [db/db_impl/db_impl_open.cc:2248] DB::Open() failed: IO error: Failed to create lock file: example.db\data/LOCK: Le processus ne peut pas accéder au fichier car ce fichier est utilisé par un autre processus.
+2026/12/27-15:27:07.588887 839c [db/db_impl/db_impl.cc:487] Shutdown: canceling all background work
+2026/12/27-15:27:07.588992 839c [db/db_impl/db_impl.cc:668] Shutdown complete

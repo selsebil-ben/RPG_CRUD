@@ -1,0 +1,109 @@
+2026/12/26-21:57:04.097006 6abc RocksDB version: 8.8.1
+2026/12/26-21:57:04.097134 6abc Compile date 2022-10-11 08:49:59
+2026/12/26-21:57:04.097165 6abc DB SUMMARY
+2026/12/26-21:57:04.097187 6abc Host name (Env):  PC-SELSEBIL
+2026/12/26-21:57:04.097205 6abc DB Session ID:  8QY2XTDEQK47SJYUL7MN
+2026/12/26-21:57:04.099895 6abc CURRENT file:  CURRENT
+2026/12/26-21:57:04.099948 6abc IDENTITY file:  IDENTITY
+2026/12/26-21:57:04.100299 6abc MANIFEST file:  MANIFEST-000035 size: 446 Bytes
+2026/12/26-21:57:04.100368 6abc SST files in example.db\data dir, Total Num: 3, files: 000017.sst 000020.sst 000033.sst 
+2026/12/26-21:57:04.100419 6abc Write Ahead Log file in example.db\data: 000004.log size: 92 ; 000011.log size: 2996 ; 000021.log size: 40 ; 000027.log size: 14712 ; 000034.log size: 80 ; 
+2026/12/26-21:57:04.100794 6abc                         Options.error_if_exists: 0
+2026/12/26-21:57:04.100832 6abc                       Options.create_if_missing: 0
+2026/12/26-21:57:04.100850 6abc                         Options.paranoid_checks: 1
+2026/12/26-21:57:04.100867 6abc             Options.flush_verify_memtable_count: 1
+2026/12/26-21:57:04.100883 6abc          Options.compaction_verify_record_count: 1
+2026/12/26-21:57:04.100901 6abc                               Options.track_and_verify_wals_in_manifest: 0
+2026/12/26-21:57:04.100918 6abc        Options.verify_sst_unique_id_in_manifest: 1
+2026/12/26-21:57:04.100934 6abc                                     Options.env: 000002451919E2A0
+2026/12/26-21:57:04.100951 6abc                                      Options.fs: WinFS
+2026/12/26-21:57:04.100967 6abc                                Options.info_log: 000002451D0CE500
+2026/12/26-21:57:04.100983 6abc                Options.max_file_opening_threads: 16
+2026/12/26-21:57:04.100999 6abc                              Options.statistics: 0000000000000000
+2026/12/26-21:57:04.101016 6abc                               Options.use_fsync: 0
+2026/12/26-21:57:04.101032 6abc                       Options.max_log_file_size: 0
+2026/12/26-21:57:04.101048 6abc                  Options.max_manifest_file_size: 1073741824
+2026/12/26-21:57:04.101064 6abc                   Options.log_file_time_to_roll: 0
+2026/12/26-21:57:04.101079 6abc                       Options.keep_log_file_num: 1000
+2026/12/26-21:57:04.101094 6abc                    Options.recycle_log_file_num: 0
+2026/12/26-21:57:04.101110 6abc                         Options.allow_fallocate: 1
+2026/12/26-21:57:04.101125 6abc                        Options.allow_mmap_reads: 0
+2026/12/26-21:57:04.101140 6abc                       Options.allow_mmap_writes: 0
+2026/12/26-21:57:04.101154 6abc                        Options.use_direct_reads: 0
+2026/12/26-21:57:04.101169 6abc                        Options.use_direct_io_for_flush_and_compaction: 0
+2026/12/26-21:57:04.101184 6abc          Options.create_missing_column_families: 1
+2026/12/26-21:57:04.101198 6abc                              Options.db_log_dir: 
+2026/12/26-21:57:04.101213 6abc                                 Options.wal_dir: 
+2026/12/26-21:57:04.101228 6abc                Options.table_cache_numshardbits: 6
+2026/12/26-21:57:04.101243 6abc                         Options.WAL_ttl_seconds: 0
+2026/12/26-21:57:04.101258 6abc                       Options.WAL_size_limit_MB: 0
+2026/12/26-21:57:04.101273 6abc                        Options.max_write_batch_group_size_bytes: 1048576
+2026/12/26-21:57:04.101288 6abc             Options.manifest_preallocation_size: 4194304
+2026/12/26-21:57:04.101303 6abc                     Options.is_fd_close_on_exec: 1
+2026/12/26-21:57:04.101317 6abc                   Options.advise_random_on_open: 1
+2026/12/26-21:57:04.101332 6abc                    Options.db_write_buffer_size: 0
+2026/12/26-21:57:04.101348 6abc                    Options.write_buffer_manager: 000002451CD77DF0
+2026/12/26-21:57:04.101365 6abc         Options.access_hint_on_compaction_start: 1
+2026/12/26-21:57:04.101380 6abc           Options.random_access_max_buffer_size: 1048576
+2026/12/26-21:57:04.101395 6abc                      Options.use_adaptive_mutex: 0
+2026/12/26-21:57:04.101474 6abc                            Options.rate_limiter: 0000000000000000
+2026/12/26-21:57:04.101491 6abc     Options.sst_file_manager.rate_bytes_per_sec: 0
+2026/12/26-21:57:04.101501 6abc                       Options.wal_recovery_mode: 2
+2026/12/26-21:57:04.101510 6abc                  Options.enable_thread_tracking: 0
+2026/12/26-21:57:04.101519 6abc                  Options.enable_pipelined_write: 0
+2026/12/26-21:57:04.101527 6abc                  Options.unordered_write: 0
+2026/12/26-21:57:04.101536 6abc         Options.allow_concurrent_memtable_write: 1
+2026/12/26-21:57:04.101545 6abc      Options.enable_write_thread_adaptive_yield: 1
+2026/12/26-21:57:04.101553 6abc             Options.write_thread_max_yield_usec: 100
+2026/12/26-21:57:04.101562 6abc            Options.write_thread_slow_yield_usec: 3
+2026/12/26-21:57:04.101571 6abc                               Options.row_cache: None
+2026/12/26-21:57:04.101579 6abc                              Options.wal_filter: None
+2026/12/26-21:57:04.101588 6abc             Options.avoid_flush_during_recovery: 0
+2026/12/26-21:57:04.101597 6abc             Options.allow_ingest_behind: 0
+2026/12/26-21:57:04.101606 6abc             Options.two_write_queues: 0
+2026/12/26-21:57:04.101614 6abc             Options.manual_wal_flush: 0
+2026/12/26-21:57:04.101623 6abc             Options.wal_compression: 0
+2026/12/26-21:57:04.101632 6abc             Options.atomic_flush: 0
+2026/12/26-21:57:04.101641 6abc             Options.avoid_unnecessary_blocking_io: 0
+2026/12/26-21:57:04.101649 6abc                 Options.persist_stats_to_disk: 0
+2026/12/26-21:57:04.101658 6abc                 Options.write_dbid_to_manifest: 0
+2026/12/26-21:57:04.101665 6abc                 Options.log_readahead_size: 0
+2026/12/26-21:57:04.101672 6abc                 Options.file_checksum_gen_factory: Unknown
+2026/12/26-21:57:04.101678 6abc                 Options.best_efforts_recovery: 0
+2026/12/26-21:57:04.101685 6abc                Options.max_bgerror_resume_count: 2147483647
+2026/12/26-21:57:04.101692 6abc            Options.bgerror_resume_retry_interval: 1000000
+2026/12/26-21:57:04.101698 6abc             Options.allow_data_in_errors: 0
+2026/12/26-21:57:04.101704 6abc             Options.db_host_id: __hostname__
+2026/12/26-21:57:04.101711 6abc             Options.enforce_single_del_contracts: true
+2026/12/26-21:57:04.101718 6abc             Options.max_background_jobs: 6
+2026/12/26-21:57:04.101724 6abc             Options.max_background_compactions: -1
+2026/12/26-21:57:04.101730 6abc             Options.max_subcompactions: 1
+2026/12/26-21:57:04.101737 6abc             Options.avoid_flush_during_shutdown: 0
+2026/12/26-21:57:04.101743 6abc           Options.writable_file_max_buffer_size: 1048576
+2026/12/26-21:57:04.101750 6abc             Options.delayed_write_rate : 16777216
+2026/12/26-21:57:04.101756 6abc             Options.max_total_wal_size: 0
+2026/12/26-21:57:04.101763 6abc             Options.delete_obsolete_files_period_micros: 21600000000
+2026/12/26-21:57:04.101772 6abc                   Options.stats_dump_period_sec: 600
+2026/12/26-21:57:04.101780 6abc                 Options.stats_persist_period_sec: 600
+2026/12/26-21:57:04.101789 6abc                 Options.stats_history_buffer_size: 1048576
+2026/12/26-21:57:04.101798 6abc                          Options.max_open_files: -1
+2026/12/26-21:57:04.101807 6abc                          Options.bytes_per_sync: 1048576
+2026/12/26-21:57:04.101816 6abc                      Options.wal_bytes_per_sync: 0
+2026/12/26-21:57:04.101824 6abc                   Options.strict_bytes_per_sync: 0
+2026/12/26-21:57:04.101833 6abc       Options.compaction_readahead_size: 2097152
+2026/12/26-21:57:04.101841 6abc                  Options.max_background_flushes: -1
+2026/12/26-21:57:04.101850 6abc Options.daily_offpeak_time_utc: 
+2026/12/26-21:57:04.101859 6abc Compression algorithms supported:
+2026/12/26-21:57:04.101868 6abc 	kZSTD supported: 1
+2026/12/26-21:57:04.101877 6abc 	kSnappyCompression supported: 0
+2026/12/26-21:57:04.101886 6abc 	kBZip2Compression supported: 0
+2026/12/26-21:57:04.101931 6abc 	kZlibCompression supported: 0
+2026/12/26-21:57:04.101945 6abc 	kLZ4Compression supported: 1
+2026/12/26-21:57:04.101955 6abc 	kXpressCompression supported: 0
+2026/12/26-21:57:04.101965 6abc 	kLZ4HCCompression supported: 1
+2026/12/26-21:57:04.101974 6abc 	kZSTDNotFinalCompression supported: 1
+2026/12/26-21:57:04.101985 6abc Fast CRC32 supported: Not supported on x86
+2026/12/26-21:57:04.101994 6abc DMutex implementation: std::mutex
+2026/12/26-21:57:04.103772 6abc [WARN] [db/db_impl/db_impl_open.cc:2248] DB::Open() failed: IO error: Failed to create lock file: example.db\data/LOCK: Le processus ne peut pas accéder au fichier car ce fichier est utilisé par un autre processus.
+2026/12/26-21:57:04.103801 6abc [db/db_impl/db_impl.cc:487] Shutdown: canceling all background work
+2026/12/26-21:57:04.103851 6abc [db/db_impl/db_impl.cc:668] Shutdown complete

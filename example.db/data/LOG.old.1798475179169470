@@ -1,0 +1,109 @@
+2026/12/28-17:26:05.716057 82a4 RocksDB version: 8.8.1
+2026/12/28-17:26:05.716372 82a4 Compile date 2022-10-11 08:49:59
+2026/12/28-17:26:05.716456 82a4 DB SUMMARY
+2026/12/28-17:26:05.716507 82a4 Host name (Env):  PC-SELSEBIL
+2026/12/28-17:26:05.716546 82a4 DB Session ID:  RXLQOLE2RLK1YGJ5S8CI
+2026/12/28-17:26:05.727433 82a4 CURRENT file:  CURRENT
+2026/12/28-17:26:05.727519 82a4 IDENTITY file:  IDENTITY
+2026/12/28-17:26:05.727824 82a4 MANIFEST file:  MANIFEST-000090 size: 619 Bytes
+2026/12/28-17:26:05.727885 82a4 SST files in example.db\data dir, Total Num: 4, files: 000064.sst 000068.sst 000081.sst 000088.sst 
+2026/12/28-17:26:05.727930 82a4 Write Ahead Log file in example.db\data: 000004.log size: 92 ; 000011.log size: 2996 ; 000021.log size: 40 ; 000027.log size: 14712 ; 000034.log size: 80 ; 000040.log size: 20 ; 000046.log size: 20 ; 000052.log size: 100 ; 000059.log size: 70 ; 000069.log size: 20 ; 000075.log size: 1301 ; 000082.log size: 1187 ; 000089.log size: 20 ; 
+2026/12/28-17:26:05.728341 82a4                         Options.error_if_exists: 0
+2026/12/28-17:26:05.728377 82a4                       Options.create_if_missing: 0
+2026/12/28-17:26:05.728394 82a4                         Options.paranoid_checks: 1
+2026/12/28-17:26:05.728408 82a4             Options.flush_verify_memtable_count: 1
+2026/12/28-17:26:05.728422 82a4          Options.compaction_verify_record_count: 1
+2026/12/28-17:26:05.728437 82a4                               Options.track_and_verify_wals_in_manifest: 0
+2026/12/28-17:26:05.728451 82a4        Options.verify_sst_unique_id_in_manifest: 1
+2026/12/28-17:26:05.728465 82a4                                     Options.env: 00000141EC9CA740
+2026/12/28-17:26:05.728480 82a4                                      Options.fs: WinFS
+2026/12/28-17:26:05.728495 82a4                                Options.info_log: 00000141966DCAD0
+2026/12/28-17:26:05.728511 82a4                Options.max_file_opening_threads: 16
+2026/12/28-17:26:05.728526 82a4                              Options.statistics: 0000000000000000
+2026/12/28-17:26:05.728542 82a4                               Options.use_fsync: 0
+2026/12/28-17:26:05.728556 82a4                       Options.max_log_file_size: 0
+2026/12/28-17:26:05.728572 82a4                  Options.max_manifest_file_size: 1073741824
+2026/12/28-17:26:05.728587 82a4                   Options.log_file_time_to_roll: 0
+2026/12/28-17:26:05.728602 82a4                       Options.keep_log_file_num: 1000
+2026/12/28-17:26:05.728617 82a4                    Options.recycle_log_file_num: 0
+2026/12/28-17:26:05.728632 82a4                         Options.allow_fallocate: 1
+2026/12/28-17:26:05.728647 82a4                        Options.allow_mmap_reads: 0
+2026/12/28-17:26:05.728662 82a4                       Options.allow_mmap_writes: 0
+2026/12/28-17:26:05.728677 82a4                        Options.use_direct_reads: 0
+2026/12/28-17:26:05.728692 82a4                        Options.use_direct_io_for_flush_and_compaction: 0
+2026/12/28-17:26:05.728707 82a4          Options.create_missing_column_families: 1
+2026/12/28-17:26:05.728722 82a4                              Options.db_log_dir: 
+2026/12/28-17:26:05.728737 82a4                                 Options.wal_dir: 
+2026/12/28-17:26:05.728752 82a4                Options.table_cache_numshardbits: 6
+2026/12/28-17:26:05.728767 82a4                         Options.WAL_ttl_seconds: 0
+2026/12/28-17:26:05.728782 82a4                       Options.WAL_size_limit_MB: 0
+2026/12/28-17:26:05.728798 82a4                        Options.max_write_batch_group_size_bytes: 1048576
+2026/12/28-17:26:05.728814 82a4             Options.manifest_preallocation_size: 4194304
+2026/12/28-17:26:05.728829 82a4                     Options.is_fd_close_on_exec: 1
+2026/12/28-17:26:05.728844 82a4                   Options.advise_random_on_open: 1
+2026/12/28-17:26:05.728859 82a4                    Options.db_write_buffer_size: 0
+2026/12/28-17:26:05.728874 82a4                    Options.write_buffer_manager: 00000141EC9CBAF0
+2026/12/28-17:26:05.728889 82a4         Options.access_hint_on_compaction_start: 1
+2026/12/28-17:26:05.728981 82a4           Options.random_access_max_buffer_size: 1048576
+2026/12/28-17:26:05.729009 82a4                      Options.use_adaptive_mutex: 0
+2026/12/28-17:26:05.729026 82a4                            Options.rate_limiter: 0000000000000000
+2026/12/28-17:26:05.729042 82a4     Options.sst_file_manager.rate_bytes_per_sec: 0
+2026/12/28-17:26:05.729058 82a4                       Options.wal_recovery_mode: 2
+2026/12/28-17:26:05.729074 82a4                  Options.enable_thread_tracking: 0
+2026/12/28-17:26:05.729089 82a4                  Options.enable_pipelined_write: 0
+2026/12/28-17:26:05.729105 82a4                  Options.unordered_write: 0
+2026/12/28-17:26:05.729120 82a4         Options.allow_concurrent_memtable_write: 1
+2026/12/28-17:26:05.729135 82a4      Options.enable_write_thread_adaptive_yield: 1
+2026/12/28-17:26:05.729149 82a4             Options.write_thread_max_yield_usec: 100
+2026/12/28-17:26:05.729165 82a4            Options.write_thread_slow_yield_usec: 3
+2026/12/28-17:26:05.729180 82a4                               Options.row_cache: None
+2026/12/28-17:26:05.729194 82a4                              Options.wal_filter: None
+2026/12/28-17:26:05.729210 82a4             Options.avoid_flush_during_recovery: 0
+2026/12/28-17:26:05.729224 82a4             Options.allow_ingest_behind: 0
+2026/12/28-17:26:05.729239 82a4             Options.two_write_queues: 0
+2026/12/28-17:26:05.729254 82a4             Options.manual_wal_flush: 0
+2026/12/28-17:26:05.729269 82a4             Options.wal_compression: 0
+2026/12/28-17:26:05.729283 82a4             Options.atomic_flush: 0
+2026/12/28-17:26:05.729298 82a4             Options.avoid_unnecessary_blocking_io: 0
+2026/12/28-17:26:05.729313 82a4                 Options.persist_stats_to_disk: 0
+2026/12/28-17:26:05.729328 82a4                 Options.write_dbid_to_manifest: 0
+2026/12/28-17:26:05.729342 82a4                 Options.log_readahead_size: 0
+2026/12/28-17:26:05.729358 82a4                 Options.file_checksum_gen_factory: Unknown
+2026/12/28-17:26:05.729373 82a4                 Options.best_efforts_recovery: 0
+2026/12/28-17:26:05.729388 82a4                Options.max_bgerror_resume_count: 2147483647
+2026/12/28-17:26:05.729402 82a4            Options.bgerror_resume_retry_interval: 1000000
+2026/12/28-17:26:05.729418 82a4             Options.allow_data_in_errors: 0
+2026/12/28-17:26:05.729432 82a4             Options.db_host_id: __hostname__
+2026/12/28-17:26:05.729448 82a4             Options.enforce_single_del_contracts: true
+2026/12/28-17:26:05.729463 82a4             Options.max_background_jobs: 6
+2026/12/28-17:26:05.729478 82a4             Options.max_background_compactions: -1
+2026/12/28-17:26:05.729493 82a4             Options.max_subcompactions: 1
+2026/12/28-17:26:05.729508 82a4             Options.avoid_flush_during_shutdown: 0
+2026/12/28-17:26:05.729523 82a4           Options.writable_file_max_buffer_size: 1048576
+2026/12/28-17:26:05.729538 82a4             Options.delayed_write_rate : 16777216
+2026/12/28-17:26:05.729553 82a4             Options.max_total_wal_size: 0
+2026/12/28-17:26:05.729567 82a4             Options.delete_obsolete_files_period_micros: 21600000000
+2026/12/28-17:26:05.729583 82a4                   Options.stats_dump_period_sec: 600
+2026/12/28-17:26:05.729598 82a4                 Options.stats_persist_period_sec: 600
+2026/12/28-17:26:05.729614 82a4                 Options.stats_history_buffer_size: 1048576
+2026/12/28-17:26:05.729629 82a4                          Options.max_open_files: -1
+2026/12/28-17:26:05.729645 82a4                          Options.bytes_per_sync: 1048576
+2026/12/28-17:26:05.729660 82a4                      Options.wal_bytes_per_sync: 0
+2026/12/28-17:26:05.729675 82a4                   Options.strict_bytes_per_sync: 0
+2026/12/28-17:26:05.729690 82a4       Options.compaction_readahead_size: 2097152
+2026/12/28-17:26:05.729705 82a4                  Options.max_background_flushes: -1
+2026/12/28-17:26:05.729720 82a4 Options.daily_offpeak_time_utc: 
+2026/12/28-17:26:05.729736 82a4 Compression algorithms supported:
+2026/12/28-17:26:05.729809 82a4 	kZSTD supported: 1
+2026/12/28-17:26:05.729831 82a4 	kSnappyCompression supported: 0
+2026/12/28-17:26:05.729848 82a4 	kBZip2Compression supported: 0
+2026/12/28-17:26:05.729863 82a4 	kZlibCompression supported: 0
+2026/12/28-17:26:05.729879 82a4 	kLZ4Compression supported: 1
+2026/12/28-17:26:05.729894 82a4 	kXpressCompression supported: 0
+2026/12/28-17:26:05.729910 82a4 	kLZ4HCCompression supported: 1
+2026/12/28-17:26:05.729925 82a4 	kZSTDNotFinalCompression supported: 1
+2026/12/28-17:26:05.729944 82a4 Fast CRC32 supported: Not supported on x86
+2026/12/28-17:26:05.729960 82a4 DMutex implementation: std::mutex
+2026/12/28-17:26:05.733402 82a4 [WARN] [db/db_impl/db_impl_open.cc:2248] DB::Open() failed: IO error: Failed to create lock file: example.db\data/LOCK: Le processus ne peut pas accéder au fichier car ce fichier est utilisé par un autre processus.
+2026/12/28-17:26:05.733462 82a4 [db/db_impl/db_impl.cc:487] Shutdown: canceling all background work
+2026/12/28-17:26:05.733546 82a4 [db/db_impl/db_impl.cc:668] Shutdown complete
